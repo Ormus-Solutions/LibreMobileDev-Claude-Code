@@ -6,6 +6,9 @@
 - `plugins/libre-mobiledev-hooks/tests/run.sh`, a test script for the hooks plugin: 33 cases, taken from the table in the plugin README, pipe one hook input each into the hook scripts and check the output and the exit code. `bash scripts/check.sh` runs it as its own step.
 - An Install section in the README of each of the 20 plugins that had none, with `/plugin install <plugin> --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code` and the same line for a terminal.
 
+### Changed
+- The root README, QUICK_START.md, CONTRIBUTING.md, `setup.sh`, three feature files of the verify skill and the `homepage` and `repository` of the 21 plugin manifests name this repo as `Ormus-Solutions/LibreMobileDev-Claude-Code`. The old `HermeticOrmus` address still redirects there.
+
 ### Fixed
 - `plugins/app-store-optimization/README.md` no longer tells you to copy the plugin into a plugins directory or shows `/aso` actions that do not exist. It lists the real ones (`audit`, `keywords`, `screenshots`, `monitor`) and names the agent and the skill as `aso-specialist` and `aso-patterns`.
 - CONTRIBUTING.md and the verify skill no longer say hosted CI runs on every pull request: `bash scripts/check.sh` is run locally before a merge. The broken Show and tell sentence in CONTRIBUTING.md is mended.
