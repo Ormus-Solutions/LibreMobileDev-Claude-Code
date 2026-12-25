@@ -3,14 +3,14 @@
 Inside Claude Code:
 
 ```
-/plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code
 /plugin install flutter-development@libre-mobiledev
 ```
 
 Or clone and install every plugin through the Claude Code CLI:
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code.git ~/projects/LibreMobileDev-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code.git ~/projects/LibreMobileDev-Claude-Code
 cd ~/projects/LibreMobileDev-Claude-Code
 ./setup.sh
 ```
@@ -18,11 +18,11 @@ cd ~/projects/LibreMobileDev-Claude-Code
 ### Install in Grok Build
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code
 grok plugin install flutter-development@LibreMobileDev-Claude-Code --trust
 ```
 
-Or one plugin straight from its folder: `grok plugin install HermeticOrmus/LibreMobileDev-Claude-Code#plugins/flutter-development --trust`. From a clone, `./setup.sh --grok` installs every plugin into Grok Build. `libre-mobiledev-hooks` uses a hook format Grok Build supports, but it has not been verified in a live Grok session yet.
+Or one plugin straight from its folder: `grok plugin install Ormus-Solutions/LibreMobileDev-Claude-Code#plugins/flutter-development --trust`. From a clone, `./setup.sh --grok` installs every plugin into Grok Build. `libre-mobiledev-hooks` uses a hook format Grok Build supports, but it has not been verified in a live Grok session yet.
 
 Then ask:
 

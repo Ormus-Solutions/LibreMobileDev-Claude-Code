@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/LibreMobileDev-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/Ormus-Solutions/LibreMobileDev-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
   <img src="https://img.shields.io/badge/Mobile-aa8142?style=flat-square&logo=flutter&logoColor=white" alt="Mobile" />
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
@@ -73,14 +73,14 @@ Each plugin ships one agent, one slash command, and one skill: 20 agents, 20 com
 ### Install from Claude Code
 
 ```
-/plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code
 /plugin install flutter-development@libre-mobiledev
 ```
 
 Install any other plugin the same way, by the name in the tables above: `/plugin install <plugin>@libre-mobiledev`. From a terminal, the same thing is:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code
+claude plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code
 claude plugin install flutter-development@libre-mobiledev
 ```
 
@@ -89,14 +89,14 @@ claude plugin install flutter-development@libre-mobiledev
 Grok Build reads the same plugin folders. Add the marketplace, then install any plugin by the name in the tables above:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code
 grok plugin install flutter-development@LibreMobileDev-Claude-Code --trust
 ```
 
 Grok asks you to trust a plugin before it installs it; `--trust` is that answer. To install one plugin straight from its folder, without the marketplace:
 
 ```bash
-grok plugin install HermeticOrmus/LibreMobileDev-Claude-Code#plugins/flutter-development --trust
+grok plugin install Ormus-Solutions/LibreMobileDev-Claude-Code#plugins/flutter-development --trust
 ```
 
 From a clone, `./setup.sh --grok` installs every plugin into Grok Build, with the same `--only`, `--list`, and `--uninstall` options. `libre-mobiledev-hooks` uses a hook format Grok Build supports, but it has not been verified in a live Grok session yet.
@@ -106,7 +106,7 @@ From a clone, `./setup.sh --grok` installs every plugin into Grok Build, with th
 `setup.sh` registers your clone as the `libre-mobiledev` marketplace and installs every plugin through the Claude Code CLI. `./setup.sh --list` shows the plugins, `./setup.sh --only flutter-development,mobile-ci-cd` installs a subset, and `./setup.sh --uninstall` removes them. It needs `claude` and `jq` on your `PATH`.
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code.git ~/projects/LibreMobileDev-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code.git ~/projects/LibreMobileDev-Claude-Code
 cd ~/projects/LibreMobileDev-Claude-Code
 ./setup.sh
 ```
@@ -137,15 +137,15 @@ Building mobile apps for regulated domains has compliance requirements this kit 
 
 ## Feedback
 
-Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
+Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
 
 ## Contribute
 
 - Cracks we found and sealed: [LEDGER.md](LEDGER.md). The open rows are work anyone can pick up.
-- Pick up work from the [Menu](pantry/MENU.md): each item has a Done-when anyone can check. Open items are also [`[menu]` issues](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and starter tasks are under [good first issues](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/contribute).
-- Claude picked the wrong agent or skill? File a [routing miss](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=routing-miss.yml).
-- Want a new plugin, agent, skill or command? Open a [plugin proposal](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=plugin-proposal.yml), or tell us in a [feedback issue](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml).
-- Show what you built in [Discussions](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) (Show and tell); ask questions in [Q&A](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/discussions/categories/q-a).
+- Pick up work from the [Menu](pantry/MENU.md): each item has a Done-when anyone can check. Open items are also [`[menu]` issues](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and starter tasks are under [good first issues](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/contribute).
+- Claude picked the wrong agent or skill? File a [routing miss](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=routing-miss.yml).
+- Want a new plugin, agent, skill or command? Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=plugin-proposal.yml), or tell us in a [feedback issue](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml).
+- Show what you built in [Discussions](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) (Show and tell); ask questions in [Q&A](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/discussions/categories/q-a).
 - How to claim an item and test your change locally: [CONTRIBUTING.md](CONTRIBUTING.md#ways-to-contribute).
 
 ## Contributing

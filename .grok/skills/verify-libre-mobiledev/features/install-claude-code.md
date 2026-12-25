@@ -11,8 +11,8 @@ A user adds LibreMobileDev-Claude-Code as a plugin marketplace in Claude Code an
 
 ## How to get to it (user POV)
 
-- Inside Claude Code: `/plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code`, then `/plugin install flutter-development@libre-mobiledev`.
-- From a terminal: `claude plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code`, then `claude plugin install flutter-development@libre-mobiledev`.
+- Inside Claude Code: `/plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code`, then `/plugin install flutter-development@libre-mobiledev`.
+- From a terminal: `claude plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code`, then `claude plugin install flutter-development@libre-mobiledev`.
 - `/plugin` inside Claude Code opens the plugin manager to browse the rest of the pack.
 
 ## Driving it with control-libre-mobiledev
@@ -29,5 +29,5 @@ Preconditions:
 ## Gotchas
 
 - The marketplace name is `libre-mobiledev` (from `.claude-plugin/marketplace.json`), not the repo name. `<plugin>@LibreMobileDev-Claude-Code` fails in Claude Code.
-- Installing from `HermeticOrmus/LibreMobileDev-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
+- Installing from `Ormus-Solutions/LibreMobileDev-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
 - Claude Code loads new plugins at the next session start. The proof is the list and details read back, not a live session.

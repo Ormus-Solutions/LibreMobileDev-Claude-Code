@@ -12,7 +12,7 @@ A user who cloned LibreMobileDev-Claude-Code runs `./setup.sh` to register the c
 
 ## How to get to it (user POV)
 
-- `git clone https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code.git`, then `cd LibreMobileDev-Claude-Code` and `./setup.sh`.
+- `git clone https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code.git`, then `cd LibreMobileDev-Claude-Code` and `./setup.sh`.
 - `./setup.sh --list`, `./setup.sh --only flutter-development`, `./setup.sh --grok`, `./setup.sh --uninstall`.
 - `./setup.sh --help` prints the options.
 
