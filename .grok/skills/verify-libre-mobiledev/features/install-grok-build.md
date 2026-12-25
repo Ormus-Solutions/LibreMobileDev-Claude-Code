@@ -11,7 +11,7 @@ A user installs LibreMobileDev-Claude-Code plugins with the Grok Build CLI, whic
 
 ## How to get to it (user POV)
 
-- From a terminal: `grok plugin marketplace add HermeticOrmus/LibreMobileDev-Claude-Code`, then `grok plugin install flutter-development@LibreMobileDev-Claude-Code --trust`.
+- From a terminal: `grok plugin marketplace add Ormus-Solutions/LibreMobileDev-Claude-Code`, then `grok plugin install flutter-development@LibreMobileDev-Claude-Code --trust`.
 - From a clone: `grok plugin marketplace add <checkout>`, then `grok plugin install flutter-development@<checkout folder name> --trust`.
 
 ## Driving it with control-libre-mobiledev

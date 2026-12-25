@@ -6,15 +6,15 @@ PRs welcome for plugin depth, framework variations, store-specific patterns, rea
 
 ### Take a Menu item
 
-[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work for this pack, each with a Done-when anyone can check, and names one as up next. Open items also show up as [`[menu]` issues](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller starter tasks as [good first issues](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/contribute). Claim one by commenting on its issue, then open a pull request that says `Closes #N`. The research behind the Menu is in [`pantry/`](pantry/README.md).
+[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work for this pack, each with a Done-when anyone can check, and names one as up next. Open items also show up as [`[menu]` issues](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller starter tasks as [good first issues](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/contribute). Claim one by commenting on its issue, then open a pull request that says `Closes #N`. The research behind the Menu is in [`pantry/`](pantry/README.md).
 
 ### Report or fix a routing miss
 
-When Claude picks the wrong agent or skill for a mobile question, or none at all, open a [routing miss](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=routing-miss.yml). The fix is almost always a sharper `description` in the frontmatter of the agent, command or skill that should have answered, which makes it a good first pull request.
+When Claude picks the wrong agent or skill for a mobile question, or none at all, open a [routing miss](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=routing-miss.yml). The fix is almost always a sharper `description` in the frontmatter of the agent, command or skill that should have answered, which makes it a good first pull request.
 
 ### Propose or build a plugin
 
-Open a [plugin proposal](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the scope is agreed before you write it. A plugin in this pack has this layout:
+Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the scope is agreed before you write it. A plugin in this pack has this layout:
 
 ```text
 plugins/<name>/
@@ -29,11 +29,11 @@ Every `description` is a routing description: it tells Claude when to use that a
 
 ### Translate
 
-The pack is English only. If you want to translate the README, QUICK_START or a learning path, open a [feedback issue](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml) first so the translation has a home and can be kept in step with the English files.
+The pack is English only. If you want to translate the README, QUICK_START or a learning path, open a [feedback issue](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml) first so the translation has a home and can be kept in step with the English files.
 
 ### Share what you built
 
-Built an app, a flow or a plugin with this pack? Share it in [Discussions](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) under Show and tell, or in a [feedback issue](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Real shipped-app stories are how the Menu learns what to build next.
+Built an app, a flow or a plugin with this pack? Share it in [Discussions](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) under Show and tell, or in a [feedback issue](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Real shipped-app stories are how the Menu learns what to build next.
 
 ### Test your change locally
 
