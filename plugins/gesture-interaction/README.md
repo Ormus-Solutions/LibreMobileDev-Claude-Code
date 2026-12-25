@@ -13,6 +13,14 @@ UIGestureRecognizer, SwiftUI gestures, Android GestureDetector/MotionEvent, Flut
 ### Skills
 - **gesture-patterns** - UIPanGestureRecognizer with velocity, custom UIGestureRecognizer subclass, Compose pointerInput/detectDragGestures, Flutter GestureDetector with fling, haptic timing table
 
+## Install
+
+```
+/plugin install gesture-interaction --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install gesture-interaction --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

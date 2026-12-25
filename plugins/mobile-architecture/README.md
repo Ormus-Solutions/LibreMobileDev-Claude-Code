@@ -13,6 +13,14 @@ Clean Architecture, MVVM, MVI, iOS Coordinator pattern, Android Navigation Compo
 ### Skills
 - **mobile-arch-patterns** - Domain/data/presentation layer code, iOS Coordinator with delegate, MVI reducer, Android NavGraph + SafeArgs, Repository implementation pattern
 
+## Install
+
+```
+/plugin install mobile-architecture --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-architecture --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash
