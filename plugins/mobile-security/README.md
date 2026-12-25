@@ -13,6 +13,14 @@ iOS Keychain, Android Keystore, certificate pinning, biometric authentication, n
 ### Skills
 - **mobile-security-patterns** - iOS Keychain CRUD with accessibility options, biometric-gated Keychain items, URL session certificate pinning, Android EncryptedSharedPreferences, Keystore-backed BiometricPrompt, Network Security Config XML
 
+## Install
+
+```
+/plugin install mobile-security --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-security --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

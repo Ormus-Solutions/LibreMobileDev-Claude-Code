@@ -13,6 +13,14 @@ Fastlane, GitHub Actions, code signing (iOS match, Android keystore), TestFlight
 ### Skills
 - **mobile-cicd-patterns** - iOS Fastfile with match, Android Fastfile with Gradle signing, GitHub Actions matrix YAML, required secrets table
 
+## Install
+
+```
+/plugin install mobile-ci-cd --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-ci-cd --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

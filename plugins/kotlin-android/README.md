@@ -13,6 +13,14 @@ Kotlin coroutines, Jetpack Compose, ViewModel + StateFlow, Room, Hilt, WorkManag
 ### Skills
 - **kotlin-android-patterns** - MVVM with StateFlow, Room Entity+DAO+Repository, Hilt module, Compose recomposition optimization with derivedStateOf, WorkManager CoroutineWorker
 
+## Install
+
+```
+/plugin install kotlin-android --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install kotlin-android --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

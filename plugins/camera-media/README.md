@@ -13,6 +13,14 @@ iOS AVFoundation, Android CameraX/Camera2, Flutter camera, ARKit/ARCore, image/v
 ### Skills
 - **camera-media-patterns** - AVCaptureSession Swift, CameraX Kotlin, Flutter camera Dart, HEIC/JPEG tradeoffs, ML Kit analysis, permission flow
 
+## Install
+
+```
+/plugin install camera-media --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install camera-media --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

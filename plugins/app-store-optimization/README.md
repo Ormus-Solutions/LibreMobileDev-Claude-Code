@@ -13,6 +13,14 @@ ASO, metadata, screenshots, A/B testing, ratings
 ### Skills
 - **Aso Patterns** - Pattern library and knowledge base for app-store-optimization
 
+## Install
+
+```
+/plugin install app-store-optimization --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install app-store-optimization --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 1. Copy this plugin to your Claude Code plugins directory

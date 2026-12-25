@@ -13,6 +13,14 @@ iOS CoreLocation, Android FusedLocationProvider, Flutter geolocator, geofencing,
 ### Skills
 - **location-patterns** - CoreLocation Swift, FusedLocation Kotlin, Flutter geolocator, iOS geofencing, Android geofencing, flutter_map, battery impact table
 
+## Install
+
+```
+/plugin install location-services --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install location-services --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

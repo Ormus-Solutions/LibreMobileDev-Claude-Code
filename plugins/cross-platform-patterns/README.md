@@ -13,6 +13,14 @@ Flutter platform channels, Kotlin Multiplatform Mobile, React Native New Archite
 ### Skills
 - **cross-platform-patterns** - Flutter MethodChannel (Dart+Swift+Kotlin), EventChannel streams, KMM expect/actual, Ktor+SQLDelight shared repo, RN TurboModule spec, platform detection
 
+## Install
+
+```
+/plugin install cross-platform-patterns --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install cross-platform-patterns --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

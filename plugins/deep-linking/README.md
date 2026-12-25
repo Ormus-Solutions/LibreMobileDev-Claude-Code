@@ -13,6 +13,14 @@ iOS Universal Links, Android App Links, custom URL schemes, deferred deep linkin
 ### Skills
 - **deep-link-patterns** - AASA JSON, assetlinks.json, iOS Swift handling, Android Kotlin handling, Flutter app_links + go_router, Branch.io deferred linking, adb/xcrun test commands
 
+## Install
+
+```
+/plugin install deep-linking --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install deep-linking --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

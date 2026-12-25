@@ -13,6 +13,14 @@ iOS VoiceOver, Android TalkBack, Flutter Semantics, WCAG 2.1 compliance for prod
 ### Skills
 - **mobile-a11y-patterns** - Platform-specific patterns with Swift, Kotlin, and Dart code examples
 
+## Install
+
+```
+/plugin install accessibility-mobile --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install accessibility-mobile --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

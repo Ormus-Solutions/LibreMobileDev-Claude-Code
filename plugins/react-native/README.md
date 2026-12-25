@@ -13,6 +13,14 @@ New Architecture (JSI/TurboModules/Fabric), Expo EAS, React Navigation, Reanimat
 ### Skills
 - **react-native-patterns** - Typed `RootStackParamList` navigation, Zustand store with MMKV persistence, Reanimated 3 swipe card with Gesture.Pan, TanStack Query infinite list, TurboModule TypeScript spec, FlatList performance props
 
+## Install
+
+```
+/plugin install react-native --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install react-native --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

@@ -7,6 +7,14 @@
 - **Command**: `/flutter` — widget design, state mgmt, platform integration
 - **Skill**: pattern library for widget trees, state, platform channels, performance
 
+## Install
+
+```
+/plugin install flutter-development --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install flutter-development --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Key capabilities
 
 - **Widget design**: composition over inheritance, stateless vs stateful, const everywhere, key usage

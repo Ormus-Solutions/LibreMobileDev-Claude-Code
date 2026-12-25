@@ -33,7 +33,7 @@ The pack is English only. If you want to translate the README, QUICK_START or a 
 
 ### Share what you built
 
-Built an app, a flow or a plugin with this pack? Share it in [Discussions](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) under Show and tell.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Real shipped-app stories are how the Menu learns what to build next.
+Built an app, a flow or a plugin with this pack? Share it in [Discussions](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/discussions/categories/show-and-tell) under Show and tell, or in a [feedback issue](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code/issues/new?template=feedback.yml). Real shipped-app stories are how the Menu learns what to build next.
 
 ### Test your change locally
 
@@ -50,7 +50,7 @@ claude plugin validate .
 claude plugin validate plugins/<plugin>
 ```
 
-Install from your clone into a throwaway config, the way CI does, and check what loaded:
+Install from your clone into a throwaway config, the way `scripts/check.sh` does, and check what loaded:
 
 ```bash
 export CLAUDE_CONFIG_DIR=$(mktemp -d)
@@ -61,7 +61,7 @@ claude plugin list
 unset CLAUDE_CONFIG_DIR
 ```
 
-`claude plugin details` lists the plugin's skills (its commands appear there too) and agents, so you can confirm a new one is picked up. CI (`.github/workflows/check.yml`, running `bash scripts/check.sh`) runs the same validate and clean-install checks on every pull request. The same script also checks that `.grok-plugin/marketplace.json` matches the Claude manifest, validates every plugin with `grok plugin validate`, and installs them into a clean Grok Build home; after you change `.claude-plugin/marketplace.json`, run `python3 scripts/sync-grok-manifest.py` and commit the file it writes. If this is your first contribution to the repo, GitHub holds that CI run until a maintainer approves it.
+`claude plugin details` lists the plugin's skills (its commands appear there too) and agents, so you can confirm a new one is picked up. This repo has no hosted CI. `bash scripts/check.sh` runs the same validate and clean-install checks for Claude Code and Grok Build; it needs `claude`, `grok`, `jq`, `git` and `python3` on PATH. Run it before you open a pull request, and a maintainer runs it on your PR head before a merge. The same script also checks that `.grok-plugin/marketplace.json` matches the Claude manifest, validates every plugin with `grok plugin validate`, and installs them into a clean Grok Build home; after you change `.claude-plugin/marketplace.json`, run `python3 scripts/sync-grok-manifest.py` and commit the file it writes.
 
 ## Welcome
 - Framework deepening per platform
@@ -74,6 +74,6 @@ unset CLAUDE_CONFIG_DIR
 - Patterns that violate store policies
 
 ## Before opening a PR
-Run `claude plugin validate .` and `claude plugin validate plugins/<plugin>` for each plugin you touched. CI runs the same checks and a clean install of every plugin. Agents live in `plugins/<plugin>/agents/<name>.md`, commands in `plugins/<plugin>/commands/<name>.md`, and skills in `plugins/<plugin>/skills/<name>/SKILL.md`, each with a frontmatter `description` that says when to use it.
+Run `claude plugin validate .` and `claude plugin validate plugins/<plugin>` for each plugin you touched. Run `bash scripts/check.sh` for the full check, clean install included. Agents live in `plugins/<plugin>/agents/<name>.md`, commands in `plugins/<plugin>/commands/<name>.md`, and skills in `plugins/<plugin>/skills/<name>/SKILL.md`, each with a frontmatter `description` that says when to use it.
 
 `feat/`, `fix/`, `deepen/<plugin>`. MIT, no CLA.

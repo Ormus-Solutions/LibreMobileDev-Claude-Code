@@ -13,6 +13,14 @@ APNs JWT auth, FCM HTTP v1, Android notification channels (API 26+), rich notifi
 ### Skills
 - **push-notification-patterns** - iOS AppDelegate FCM+APNs setup, UNNotificationServiceExtension for image download, Android Application channel creation, FirebaseMessagingService with NotificationCompat, FCM HTTP v1 payload JSON, state handling summary
 
+## Install
+
+```
+/plugin install push-notifications --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install push-notifications --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

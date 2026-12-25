@@ -13,6 +13,14 @@ XCTest, XCUITest, Espresso, Compose testing, Flutter widget/integration tests, D
 ### Skills
 - **mobile-testing-patterns** - XCTest async/await with mocks, XCUITest checkout flow, Espresso with Compose, Flutter widget test with Riverpod overrides, Flutter integration test, golden test with matchesGoldenFile
 
+## Install
+
+```
+/plugin install mobile-testing --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-testing --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

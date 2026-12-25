@@ -13,6 +13,14 @@ iOS Instruments, Android Profiler, Flutter DevTools, launch time, memory managem
 ### Skills
 - **mobile-perf-patterns** - Image downsampling with ImageIO, OS Signpost launch measurement, StrictMode for Android main thread violations, RecyclerView DiffUtil, Flutter RepaintBoundary and compute()
 
+## Install
+
+```
+/plugin install mobile-performance --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-performance --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

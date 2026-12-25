@@ -13,6 +13,14 @@ Core Data, Room, Drift, background sync with BGTaskScheduler/WorkManager, confli
 ### Skills
 - **offline-first-patterns** - Room Entity with syncStatus, CoroutineWorker SyncWorker with retry, Core Data background context pattern, Drift table with sync metadata, Repository write-local-first, conflict resolution matrix, Flutter connectivity_plus sync trigger
 
+## Install
+
+```
+/plugin install offline-first --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install offline-first --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash
