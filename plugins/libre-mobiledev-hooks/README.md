@@ -26,4 +26,4 @@ Or from a terminal: `claude plugin install libre-mobiledev-hooks@libre-mobiledev
 echo '{"tool_name":"Read","tool_input":{"file_path":"android/key.properties"}}' | hooks/pre-tool-use.sh
 ```
 
-It prints a `permissionDecision: "ask"` JSON object for a sensitive path and nothing for an ordinary one.
+It prints a `permissionDecision: "ask"` JSON object for a sensitive path and nothing for an ordinary one. `bash tests/run.sh` runs the cases for each row of the table above and prints how many passed.

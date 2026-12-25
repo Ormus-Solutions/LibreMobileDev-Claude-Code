@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# The one check command for LibreMobileDev-Claude-Code. CI runs it on every pull request and on every push to
-# main (.github/workflows/check.yml), and the kitchen's Desk runs it before opening a PR.
-# It validates the marketplace and every plugin with Claude Code and with Grok Build, then
-# installs every plugin into a clean Claude Code config and a clean Grok Build home.
+# The one check command for LibreMobileDev-Claude-Code. No hosted CI runs it: run it locally
+# before a merge, as the kitchen's Desk does before opening a PR.
+# It validates the marketplace and every plugin with Claude Code and with Grok Build, runs the
+# hook tests, then installs every plugin into a clean Claude Code config and a clean Grok Build home.
 # Needs claude, grok, jq, git and python3 on PATH. Your own config is never touched: both
 # installs go to a scratch folder that is removed on exit. Stops at the first failure.
 set -euo pipefail
@@ -23,6 +23,9 @@ for p in $(jq -r '.plugins[].source | strings' .claude-plugin/marketplace.json);
   echo "-- $p"
   claude plugin validate "$p"
 done
+
+step "Hooks: every promise of libre-mobiledev-hooks holds"
+bash plugins/libre-mobiledev-hooks/tests/run.sh
 
 step "Claude Code: every plugin installs into a clean config"
 export CLAUDE_CONFIG_DIR="$SCRATCH/claude-config"
