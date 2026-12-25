@@ -13,6 +13,14 @@ Firebase Analytics, Amplitude, Mixpanel, AppsFlyer attribution, Crashlytics, Sen
 ### Skills
 - **analytics-patterns** - AnalyticsService abstraction (Swift + Kotlin), Firebase event constraints, DebugView commands, Crashlytics error recording, AppsFlyer attribution, funnel event schema
 
+## Install
+
+```
+/plugin install mobile-analytics --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-analytics --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

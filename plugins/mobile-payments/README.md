@@ -13,6 +13,14 @@ Apple StoreKit 2, Google Play Billing Library 6+, RevenueCat, Stripe, subscripti
 ### Skills
 - **payment-patterns** - StoreKit 2 full flow Swift, Play Billing Kotlin with acknowledgment, RevenueCat iOS+Android, subscription renewal states
 
+## Install
+
+```
+/plugin install mobile-payments --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install mobile-payments --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash

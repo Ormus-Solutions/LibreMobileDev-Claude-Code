@@ -13,6 +13,14 @@ Swift concurrency (async/await, actors, AsyncStream), SwiftUI (ViewBuilder, Pref
 ### Skills
 - **swift-ios-patterns** - Actor + AsyncStream for live data, PreferenceKey child-to-parent communication, Layout protocol for flow tags, UIViewRepresentable with Coordinator, Combine debounced search, SwiftData @Model + @Query
 
+## Install
+
+```
+/plugin install swift-ios --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code
+```
+
+From a terminal: `claude plugin install swift-ios --marketplace Ormus-Solutions/LibreMobileDev-Claude-Code`. This one-step form needs Claude Code 2.1.275 or later; on an older version add the marketplace first, as the [root README](../../README.md#quick-start) shows.
+
 ## Quick Start
 
 ```bash
